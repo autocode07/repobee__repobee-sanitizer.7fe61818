@@ -25,7 +25,6 @@ def sanitize_text(lines: List[str], strip: bool = False) -> Optional[str]:
 
 
 def _sanitize(lines: List[str], strip: bool = False) -> Iterable[str]:
-    keep = True
     prefix_length = 0
     for line in lines:
         marker = _syntax.contained_marker(line)
@@ -40,3 +39,4 @@ def _sanitize(lines: List[str], strip: bool = False) -> Iterable[str]:
             keep = True
         if keep and not marker:
             yield line[prefix_length:]
+    keep = True
