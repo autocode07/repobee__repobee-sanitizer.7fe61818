@@ -167,7 +167,4 @@ def contained_marker(line: str) -> Optional[Markers]:
         A :py:class:Markers: contained in the line, or ``None`` if there is no
         marker in the line.
     """
-    for marker in Markers:
-        if marker.value in line:
-            return marker
     return None
